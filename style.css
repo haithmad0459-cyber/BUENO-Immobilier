@@ -725,4 +725,102 @@ main {
     border-radius: 3%;
     
 }
+/* Empêcher le débordement horizontal global */
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+}
 
+/* Forcer toutes les images à ne jamais dépasser leur parent */
+img {
+    max-width: 100%;
+    height: auto; /* Important pour garder le ratio */
+}
+
+/* Ajuster les conteneurs Bootstrap si vous les utilisez */
+.container {
+    padding-right: 15px;
+    padding-left: 15px;
+}
+@media (max-width: 767px) {
+    /* 1. Header & Logo */
+    .logo {
+        height: 60px; /* Plus petit sur mobile */
+    }
+
+    /* 2. Slider / Images Accueil */
+    .slider-img {
+        height: 400px; /* Réduire la hauteur du slider pour mobile */
+    }
+
+    .home-image img {
+        height: 280px;
+        width: 280px;
+        margin: 0 auto;
+        display: block;
+    }
+
+    /* 3. Section Expert (Flexbox en colonne) */
+    .expert-wrapper {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .expert-photo {
+        width: 80px;
+        height: 80px;
+        right: 10px;
+        bottom: -20px;
+    }
+
+    /* 4. Gestion des marges négatives (Très important) */
+    /* Vos marges négatives actuelles vont casser le layout sur mobile */
+    #marging, .image2, .imga, .contact-infos {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        margin-top: 20px !important;
+        margin-bottom: 20px !important;
+        width: 100% !important;
+    }
+
+    /* 5. Images spécifiques */
+    .imga {
+        height: auto; /* Ne pas forcer 600px sur un petit écran */
+        border-width: 3px;
+    }
+
+    .image2 {
+        height: auto;
+        width: 100%;
+    }
+
+    /* 6. Typographie */
+    .section-heading h3 {
+        font-size: 28px !important;
+        letter-spacing: 2px;
+    }
+
+    .expert-content h3 {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    /* 7. Boutons flottants (WhatsApp/FB) */
+    .whatsapp, .facebook-btn {
+        width: 50px;
+        height: 50px;
+        font-size: 22px;
+        right: 15px;
+    }
+    .facebook-btn { bottom: 80px; }
+    .whatsapp { bottom: 15px; }
+
+    /* 8. Formulaire de contact */
+    .contact-form-modern {
+        padding: 15px;
+    }
+    
+    .btn-modern {
+        width: 100%; /* Bouton prend toute la largeur */
+    }
+}

@@ -173,13 +173,13 @@ a:hover {
 .bg-dark {
   background-color: var(--dark-color) !important;
 }
-/* Couleurs icones contact */
+
 .bg-1 { background-color: #6ad5d0 !important; }
 .bg-2 { background-color: #FEC447; }
 .bg-3 { background-color: #f0bd9a; }
 
 
-/* --- Main Sections --- */
+
 main {
   position: relative;
   z-index: 1;
@@ -208,19 +208,11 @@ main {
   z-index: 1;
 }
 
-/* Image About */
-.image2{
-  margin-top: -100px;
-  height: 500px;
-  width: 900px;
-  margin-bottom: -80px;
-}
 
 .about-text p {
   font-size: 18px;
 }
 
-/* Section Headings */
 .section-heading {
  padding-bottom: 20px;
  text-align: center;
@@ -437,7 +429,6 @@ main {
     background: linear-gradient(45deg, #0084ff, #00c6ff);
 }
 
-/* TEXT STYLE */
 .contact-infos h5 {
     margin-bottom: 5px;
     font-weight: 600;
@@ -454,7 +445,6 @@ main {
     color: #fff;
 }
 
-/* MESSENGER BUTTON STYLE */
 .contact-infos .bg-3 + .ps-3 a {
     display: inline-block;
     margin-top: 6px;
@@ -468,9 +458,7 @@ main {
 .contact-infos .bg-3 + .ps-3 a:hover {
     opacity: 0.85;
 }
-/* --- Contact Infos Responsive --- */
 
-/* Tablettes et petits écrans (768px à 991px) */
 @media (max-width: 991px) {
     .contact-infos {
         margin-left: 0;
@@ -534,8 +522,9 @@ main {
 }
 .slider-img {
     width: 100%;
-    height: 730px; /* même hauteur pour tous les slides */
+    height: 650px;
     object-fit: cover;
+    margin-top: 90px;
 }
 .whatsapp {
     position: fixed;
@@ -660,15 +649,12 @@ main {
     line-height: 40px;
 }
 
-
-/* Focus */
 .contact-form-modern input:focus,
 .contact-form-modern textarea:focus {
     border-bottom-color: #271a0c; 
     outline: none;
 }
 
-/* Checkbox */
 .contact-form-modern .form-check {
     display: flex;
     align-items: center;
@@ -680,7 +666,7 @@ main {
     color: #7a7065;
 }
 
-/* Bouton moderne */
+
 .btn-modern {
     display: inline-flex;
     align-items: center;
@@ -721,36 +707,36 @@ main {
     height: 600px;
     width: 100%;
     margin-left: -30px;
-    border: 5px solid #534028;
+    border: 3px solid #ffffff;
     border-radius: 3%;
     
 }
-/* Empêcher le débordement horizontal global */
+
 html, body {
     overflow-x: hidden;
     width: 100%;
 }
 
-/* Forcer toutes les images à ne jamais dépasser leur parent */
+
 img {
     max-width: 100%;
-    height: auto; /* Important pour garder le ratio */
+    height: auto; 
 }
 
-/* Ajuster les conteneurs Bootstrap si vous les utilisez */
+
 .container {
     padding-right: 15px;
     padding-left: 15px;
 }
 @media (max-width: 767px) {
-    /* 1. Header & Logo */
+    
     .logo {
-        height: 60px; /* Plus petit sur mobile */
+        height: 60px; 
     }
 
-    /* 2. Slider / Images Accueil */
+  
     .slider-img {
-        height: 400px; /* Réduire la hauteur du slider pour mobile */
+        height: 400px; 
     }
 
     .home-image img {
@@ -760,7 +746,7 @@ img {
         display: block;
     }
 
-    /* 3. Section Expert (Flexbox en colonne) */
+    
     .expert-wrapper {
         flex-direction: column;
         gap: 30px;
@@ -773,8 +759,7 @@ img {
         bottom: -20px;
     }
 
-    /* 4. Gestion des marges négatives (Très important) */
-    /* Vos marges négatives actuelles vont casser le layout sur mobile */
+    
     #marging, .image2, .imga, .contact-infos {
         margin-left: 0 !important;
         margin-right: 0 !important;
@@ -783,18 +768,15 @@ img {
         width: 100% !important;
     }
 
-    /* 5. Images spécifiques */
+    
     .imga {
-        height: auto; /* Ne pas forcer 600px sur un petit écran */
+        height: auto; 
         border-width: 3px;
+
     }
 
-    .image2 {
-        height: auto;
-        width: 100%;
-    }
-
-    /* 6. Typographie */
+    
+   
     .section-heading h3 {
         font-size: 28px !important;
         letter-spacing: 2px;
@@ -805,7 +787,7 @@ img {
         text-align: center;
     }
 
-    /* 7. Boutons flottants (WhatsApp/FB) */
+    
     .whatsapp, .facebook-btn {
         width: 50px;
         height: 50px;
@@ -815,12 +797,22 @@ img {
     .facebook-btn { bottom: 80px; }
     .whatsapp { bottom: 15px; }
 
-    /* 8. Formulaire de contact */
+    
     .contact-form-modern {
         padding: 15px;
     }
     
     .btn-modern {
-        width: 100%; /* Bouton prend toute la largeur */
+        width: 100%;
     }
+}
+html {
+  scroll-behavior: smooth;
+}
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px; 
+}
+#expert {
+height: 570px;
 }

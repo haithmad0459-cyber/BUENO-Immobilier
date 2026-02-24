@@ -345,6 +345,18 @@ main {
   margin-bottom: -150px;
 }
 
+/* contact button adjustments */
+.navbar .colored-btn {
+    display: inline-block;
+}
+@media (max-width: 991px) {
+    .navbar .colored-btn {
+        width: 100%;
+        text-align: center;
+        margin: 8px 0;
+    }
+}
+
 /* --- Footer --- */
 .footer {
     background-color: var(--dark-color);
@@ -367,6 +379,15 @@ main {
   .section { padding: 80px 0; }
   .section-heading { padding-bottom: 40px; }
   .section-heading h3 { font-size: 45px; }
+
+  /* compact header on mobile */
+  .main-header .navbar {
+      padding-top: 0.2rem;
+      padding-bottom: 0.2rem;
+  }
+  .logo {
+      height: 50px;
+  }
 }
 
 @media (max-width: 767px) {
